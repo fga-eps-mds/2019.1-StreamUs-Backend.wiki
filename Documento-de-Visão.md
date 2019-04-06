@@ -1,5 +1,3 @@
-# Documento de Visão
----
 ## Histórico de Revisão  
 | Data       | Versão | Descrição  | Autores|
 |------------|--------|------------|--------|
