@@ -11,3 +11,7 @@
 |Data e hora| Participantes | Objetivo | Faltantes |
 |-----------|---------------|----------|-----------|
 |06/04/19 15:20| Iago Oliveira, Lucas Lopes, Matheus Clemente, Pedro Daniel, João Victor, Ygor Galeno, Marcelo Martins | Finalizar documento de visão e arquitetura junto a MDS, planejamento da sprint 2| Nícalo Ribeiro |
+
+|Data e hora| Participantes | Objetivo | Faltantes |
+|-----------|---------------|----------|-----------|
+|13/04/19 15:20|Nícalo Ribeiro, Lucas Lopes, Matheus Clemente, Pedro Daniel, João Victor, Ygor Galeno, Marcelo Martins | Finalização das issues e Planejamento sprint 3 | Iago Oliveira |
