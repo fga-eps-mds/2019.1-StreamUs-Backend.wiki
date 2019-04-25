@@ -15,6 +15,13 @@
 |Pontos de dívida passada|0|
 |Pontuação Total|12|
 
+
+|Papel| Responsável|
+|-----|------------|
+|Scrum Master, DevOps| Ygor Galeno|
+|Arquiteto, PO| Marcelo Martins|
+|Desenvolvedor| Iago, João Victor, Lucas, Matheus, Nícalo, Pedro|
+
 ## Sprint Review
 
 |Bom|Ruim|Melhorar|
