@@ -1,3 +1,10 @@
+## Sprint Backlog
+|Issue|Descrição|Pontos|Responsáveis|
+|-----|---------|------|------------|
+|[#3](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/3)| Treinamento de Docker| 8 | Ygor e Marcelo|
+|[#5](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/5)| Definir Licença| 2 |  Ygor e Marcelo|
+|[#6](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/6)| Realizar pesquisa| 2 | Todos|
+
 ## Sprint Planning
 |**Sprint** | **1**|
 |------|---|
