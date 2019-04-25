@@ -1,3 +1,28 @@
 ## Sprint Planning
+|**Sprint** | **1**|
+|------|---|
+|Inicio|24/03/19|
+|Término|30/03/19|
+|Duração| 7 dias|
+|Pontos Planejados|12 |
+|Pontos de dívida passada|0|
+|Pontuação Total|12|
+
 ## Sprint Review
+
+|Bom|Ruim|Melhorar|
+|----|----|-------|
+|Integração dos membros, todo mundo conseguiu configurar ambiente|Estudo de tecnologias da equipe, respostas da daily no slack|Metas de estudo, Integração dos membros|
+
+|||
+|------|-----|
+|Total de Pontos Planejados|12|
+|Total de Pontos Planejados e Concluídos|12|
+|Total de Pontos de dívida passada|0|
+|Total de Pontos de dívida concluídos|0|
+|Total de Pontos Adicionados|0|
+|Total de Pontos Adicionados e Concluídos|0|
+|Total de Pontos Concluídos|12|
+|Dívida para a próxima Sprint|0|
+
 ### Quadros
