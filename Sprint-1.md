@@ -32,27 +32,26 @@
 ## Sprint Review
 |||
 |------|-----|
-|Total de Pontos Planejados|12|
-|Total de Pontos Planejados e Concluídos|12|
+|Total de Pontos Planejados|39|
+|Total de Pontos Planejados e Concluídos|39|
 |Total de Pontos de dívida passada|0|
 |Total de Pontos de dívida concluídos|0|
 |Total de Pontos Adicionados|0|
 |Total de Pontos Adicionados e Concluídos|0|
-|Total de Pontos Concluídos|12|
+|Total de Pontos Concluídos|39|
 |Dívida para a próxima Sprint|0|
 
 ### Retrospectiva
 |Bom|Ruim|Melhorar|
 |----|----|-------|
-
-
-
+|Participação ativa de todos, Melhor overview da arquitetura/escopo do projeto, Integração dos membros| Estudo de tecnologias da equipe, Demora na entrega | Respostas da daily no slack, Entrega contínua |
 
 ### Quadros
 * **Burndown**
+![burndown-s1](https://i.imgur.com/iXlRi2Z.png)
 
 * **Velocity**
-
-* **Quadro de conhecimentos**
+![velocity-s1](https://i.imgur.com/WHzEn5A.png)
 
 * **Quadro de Pareamento**
+![pareamento-s1](https://i.imgur.com/hLUykVj.png)
