@@ -44,3 +44,10 @@
 
 
 ### Quadros
+* **Burndown**
+
+![burndown-s0](https://i.imgur.com/SP7BvXT.png)
+
+* **Velocity**
+
+![velocity-s0](https://imgur.com/BjouvA5.png)
