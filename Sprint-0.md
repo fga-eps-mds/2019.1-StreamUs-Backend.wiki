@@ -8,7 +8,7 @@
 |[#6](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/6)| Realizar pesquisa| 2 | Todos|
 
 ### **Duração**
-|Sprint | 1 |
+|Sprint | 0 |
 |------|---|
 |Inicio|24/03/19|
 |Término|30/03/19|
