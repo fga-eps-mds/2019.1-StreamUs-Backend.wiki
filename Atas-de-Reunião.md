@@ -19,3 +19,7 @@
 |Data e hora| Participantes | Objetivo | Faltantes |
 |-----------|---------------|----------|-----------|
 |18/04/19 19:00|Nícalo Ribeiro, Iago Oliveira, Matheus Clemente, Pedro Daniel, João Victor, Ygor Galeno, Marcelo Martins | Criação e finalização de protótipo, Finalização das issues e Planejamento sprint 4 | Lucas Lopes |
+
+|Data e hora| Participantes | Objetivo | Faltantes |
+|-----------|---------------|----------|-----------|
+|27/04/19 14:30| Todos | Finalização das issues e Planejamento sprint 5 | - |
