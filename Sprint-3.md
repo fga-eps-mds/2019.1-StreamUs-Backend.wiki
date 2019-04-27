@@ -50,15 +50,17 @@
 ### Retrospectiva
 |Bom|Ruim|Melhorar|
 |----|----|-------|
+|Maior interação entre os membros, entregas mais rápidas| Pouco tempo para focar no projeto | Focar mais no projeto |
 
 ### Quadros
 * **Burndown**
-
+![burndown-s3](https://i.imgur.com/D4h3HfK.png)
 
 * **Velocity**
-
+![velocity-s3](https://i.imgur.com/cY3bLar.png)
 
 * **Quadro de Pareamento**
-
+![pareamento-s3](https://i.imgur.com/j8KhFou.png)
 
 * **Quadro de Conhecimentos**
+![conhecimento-s3](https://i.imgur.com/SjyFXGN.png)
