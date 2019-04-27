@@ -1,1 +1,1 @@
-![roadmapArchitect](https://i.imgur.com/WUYf4DH.png)
+![roadmapArchitect](https://i.imgur.com/WUYf4DH.pn)
