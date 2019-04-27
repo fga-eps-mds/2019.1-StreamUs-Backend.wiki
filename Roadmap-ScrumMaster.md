@@ -1,1 +1,0 @@
-![scrum](https://i.imgur.com/I7nyaNZ.png)
