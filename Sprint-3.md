@@ -7,7 +7,7 @@
 |[#23](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/23)| Criação da EVM | 5 |Ygor e Marcelo|
 |[#28](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/28)| Protótipo de alta fidelidade | 8 | Todos|
 |[#30](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/30)| Integrar ferramenta de análise estática de código | 2 | Ygor e Marcelo |
-|[#32](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/32)| Configurar CI/CD | Ygor e Marcelo |
+|[#32](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/32)| Configurar CI/CD | 3 | Ygor e Marcelo |
 
 
 * **Issues de Dívida** 
