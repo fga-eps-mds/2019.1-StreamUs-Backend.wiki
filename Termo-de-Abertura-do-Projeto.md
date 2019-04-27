@@ -51,14 +51,14 @@ O Projeto tem duas entregas principais chamadas Release, onde será apresentado 
 
 |Cargo|Quantidade|Salário(mês) |Salário(hora)|Total|
 |-----|----------|-------------|-------------|-----|
-|Desenvolvedor React||6 |R$3.600|R$22,50|R$ 86.400,00|
+|Desenvolvedor React|6 |R$3.600|R$22,50|R$ 86.400,00|
 |Analista, Arquiteto, DevOps, Scrum Master|2|R$8.600|R$53,75|R$ 68.800,00|
 
 ### 8.3 Custo de ferramentas
 
 |Ferramenta|Quantidade de meses|Valor(por mês)|Total|
 |----------|-------------------|--------------|-----|
-|AWS|2|R$ 34,11|R$ 68,22|
+|DigitalOcean|2|R$ 19,75|R$ 39,50|
 |GitLabCI|3|R$ 15,60|R$ 46,80|
 |Domínio|12|R$ 2,50|R$ 30,00|
 
@@ -67,7 +67,7 @@ O Projeto tem duas entregas principais chamadas Release, onde será apresentado 
 |Custo|Total|
 |-----|-----|
 |Aquisição|R$ 28.000,00|
-|Ferramentas|R$ 145,02|
+|Ferramentas|R$ 116,30|
 |Pessoal|R$ 155.200,00|
 
 9. Equipe
