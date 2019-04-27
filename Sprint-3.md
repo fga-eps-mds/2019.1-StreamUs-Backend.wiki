@@ -19,7 +19,7 @@
 |[#12](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/12)| Login Spotify| 8 | Lucas, Iago|
 
 ### **Duração**
-|Sprint | 2 |
+|Sprint | 3 |
 |------|---|
 |Inicio|14/04/19|
 |Término|20/04/19|
