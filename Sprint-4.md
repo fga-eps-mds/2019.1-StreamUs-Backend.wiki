@@ -58,3 +58,4 @@
 ![pareamento-s4](https://i.imgur.com/gQc41Nn.png)
 
 * **Quadro de Conhecimentos**
+![conhecimentos-s4](https://i.imgur.com/CKDp520.png)
