@@ -1,1 +1,1 @@
-![arquiteto](https://i.imgur.com/jtarrU6.png)
+![arquiteto](https://i.imgur.com/JhvfDhj.png)
