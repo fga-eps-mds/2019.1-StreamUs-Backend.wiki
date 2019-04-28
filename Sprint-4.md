@@ -5,8 +5,6 @@
 |Issue|Descrição|Pontos|Responsáveis|
 |-----|---------|------|------------|
 |[#39](https://github.com/fga-eps-mds/2019.1-StreamUs-Backend/issues/39)| Criar componente de Usuário Logado | 8 | Pedro e Lucas |
-|[#40](https://github.com/fga-eps-mds/2019.1-StreamUs-Backend/issues/40)| Dar deploy do Frontend | 5 |
-
 
 * **Issues de Dívida** 
 
