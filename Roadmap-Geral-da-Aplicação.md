@@ -1,0 +1,1 @@
+![geral](https://i.imgur.com/UR1yCoy.png)
