@@ -1,1 +1,1 @@
-![DevOps](https://i.imgur.com/zWnzRz4.png)
+![DevOps](https://i.imgur.com/SF493xo.png)
