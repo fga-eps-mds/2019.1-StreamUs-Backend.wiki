@@ -70,7 +70,7 @@ O Projeto tem duas entregas principais chamadas Release, onde será apresentado 
 |Ferramentas|R$ 116,30|
 |Pessoal|R$ 155.200,00|
 
-9. Equipe
+## 9. Equipe
 A equipe é composta por Engenharia de Produto de Software(EPS) e Métodos de Desenvolvimento de Software(MDS). A equipe é formada por:
  
 |Equipe|Integrante|Email|Git|
