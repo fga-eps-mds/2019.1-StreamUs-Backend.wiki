@@ -69,7 +69,13 @@ A API  para comunicação e interação com os serviços do Spotify
 #### 2.4 React Native Web
 
 <p>
-Um framework que possibilita a execução de componentes e APIs React Native na Web usando o React DOM, O React Native permite criar aplicativos movéis usando apenas Javascript, usando o mesmo design que o React, o React Native permite compor uma rica interface de usuário móvel usando componentes declara#### 2.5 ArangoDB
+Um framework que possibilita a execução de componentes e APIs React Native na Web usando o React DOM, O React Native permite criar aplicativos movéis usando apenas Javascript, usando o mesmo design que o React, o React Native permite compor uma rica interface de usuário móvel usando componentes declara
+
+</p>
+
+#### 2.5 ArangoDB
+
+<p>
 
 <p>
 É um sistema nativo de banco de dados multi-modelo NoSQL, ele suporta três modelos de dados com um núcleo de banco de dados e uma linguagem de consulta AQL.
