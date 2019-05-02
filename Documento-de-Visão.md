@@ -137,8 +137,8 @@ O software *StreamUs* tem como objetivo possibilitar ao usuário escutar/adminis
 
 |Benefício para o Cliente|Recursos de Suporte|              
 |-----------|-----------|                 
-|Criar/admnistrar listas de música nas mesma sala| O software possibilitará que o usuário crie e/ou colabore dentro de uma playlist para que seja possível escutar músicas em grupo |           
-|Convidar usuários para participar da sala| Será possível que o usuário envie convites para outros usuário colaborarem na playlist criada |               
+|Criar/administrar listas de música nas mesma sala| O software possibilitará que o usuário crie e/ou colabore dentro de uma playlist para que seja possível escutar músicas em grupo |           
+|Convidar usuários para participar da sala| Será possível que o usuário envie convites para outros usuários colaborarem na playlist criada |               
 |Votar para administrar posição de músicas na lista| será implementado um sistema de avaliação das músicas contidas na lista de reprodução, pelo usuário |           
 |Receber notificações relevantes| O usuário receberá notificações sobre o resultado de suas ações na interação com a aplicação|              
 
