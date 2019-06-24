@@ -20,31 +20,34 @@
 |Término|04/05/19|
 |Duração| 7 dias|
 |Pontos Planejados|21|
-|Pontos de dívida passada||
-|Pontuação Total||
+|Pontos de dívida passada|21|
+|Pontuação Total|21|
 
 ### **Papéis**
 |Papel| Responsável|
 |-----|------------|
-|Scrum Master, DevOps| |
-|Arquiteto, PO| |
-|Desenvolvedor| |
+|Scrum Master|Lucas|
+|DevOps|Ygor|
+|Arquiteto|Pedro|
+|PO|Marcelo|
+|Desenvolvedor|Todos|
 
 ## Sprint Review
 |||
 |------|-----|
-|Total de Pontos Planejados||
-|Total de Pontos Planejados e Concluídos||
-|Total de Pontos de dívida passada||
-|Total de Pontos de dívida concluídos||
-|Total de Pontos Adicionados||
-|Total de Pontos Adicionados e Concluídos||
-|Total de Pontos Concluídos||
-|Dívida para a próxima Sprint||
+|Total de Pontos Planejados|21|
+|Total de Pontos Planejados e Concluídos|16|
+|Total de Pontos de dívida passada|21|
+|Total de Pontos de dívida concluídos|0|
+|Total de Pontos Adicionados|0|
+|Total de Pontos Adicionados e Concluídos|0|
+|Total de Pontos Concluídos|16|
+|Dívida para a próxima Sprint|21|
 
 ### Retrospectiva
 |Bom|Ruim|Melhorar|
 |----|----|-------|
+|Melhora da interação da equipe, percepção de pontos falhos, apontados na primeira release| Dívidas técnicas permaneceram, inexperiência com a tecnologia escolhida para o front-end, problemas com a configuração do ambiente Docker | Começar a trabalhar na sprint mais cedo, pontualidade nas reuniões no geral|
 
 ### Quadros
 
