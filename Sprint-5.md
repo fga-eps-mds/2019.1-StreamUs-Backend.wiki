@@ -23,7 +23,7 @@
 |Duração| 7 dias|
 |Pontos Planejados|21|
 |Pontos de dívida passada|21|
-|Pontuação Total|21|
+|Pontuação Total|42|
 
 ### **Papéis**
 |Papel| Responsável|
@@ -40,10 +40,10 @@
 |Total de Pontos Planejados|21|
 |Total de Pontos Planejados e Concluídos|16|
 |Total de Pontos de dívida passada|21|
-|Total de Pontos de dívida concluídos|0|
+|Total de Pontos de dívida concluídos|5|
 |Total de Pontos Adicionados|0|
 |Total de Pontos Adicionados e Concluídos|0|
-|Total de Pontos Concluídos|16|
+|Total de Pontos Concluídos|21|
 |Dívida para a próxima Sprint|21|
 
 ### Retrospectiva
