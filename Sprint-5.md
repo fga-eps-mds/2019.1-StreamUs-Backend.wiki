@@ -52,15 +52,14 @@
 ### Quadros
 
 * **Burndown**
+![Burndown-s5](https://i.imgur.com/z7CIVNo.png)
 
-
-* **Velocity**
-
+* **Velocity**     
+![velocity-s5](https://i.imgur.com/PWzUQ8I.png)
 
 * **Quadro de Pareamento**
-
-
+![pareament0-s5](https://i.imgur.com/V2qEzEs.png)
 
 * **Quadro de Conhecimentos**
-
+![conhecimento-s5](https://i.imgur.com/yH6P4PH.png)
 
