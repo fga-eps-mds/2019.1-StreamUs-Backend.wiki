@@ -7,6 +7,13 @@
 |[#39](https://github.com/fga-eps-mds/2019.1-StreamUs-Backend/issues/39)|Criar componente de Usuário Logado| 8 | Lucas e Pedro |
 |[#41](https://github.com/fga-eps-mds/2019.1-StreamUs-Backend/issues/41)|Criar componente Criar Sala| 8 | Matheus e João |
 
+* **Issues de Dívida**   
+
+|Issue|Descrição|Pontos|Responsáveis|
+|-----|---------|------|------------|
+|[#13](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/13)| Administrar sala | 8 | Nícalo e Matheus |
+|[#12](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/12)| Login Spotify| 8 | Lucas, Iago|
+|[#37](https://github.com/fga-eps-mds/2019.1-streamus-backend/issues/37)|Dar deploy do backend| 5 | Ygor e Marcelo|
 
 ### **Duração**
 |Sprint | 5 |
