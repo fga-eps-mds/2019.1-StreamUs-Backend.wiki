@@ -60,7 +60,7 @@
 
 * **Velocity**
 
-![velocity-s4](https://i.imgur.com/ZsSaBgT.png)
+![velocity-s4](https://imgur.com/rNMc5tg.png)
 
 * **Quadro de Pareamento**
 
