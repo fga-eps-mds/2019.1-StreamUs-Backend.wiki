@@ -59,7 +59,7 @@
 ![burndown-s6](https://i.imgur.com/nhJrewh.png)
 
 * **Velocity**     
-![velocity-s6](https://imgur.com/8p9GRGM.png)
+![velocity-s6](https://imgur.com/5gWYFmG.png)
 
 * **Quadro de Pareamento**
 ![pareamento-s6](https://i.imgur.com/Zg0Fgvj.png)
