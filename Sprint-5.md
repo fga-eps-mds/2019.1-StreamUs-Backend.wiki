@@ -38,12 +38,12 @@
 |||
 |------|-----|
 |Total de Pontos Planejados|21|
-|Total de Pontos Planejados e Concluídos|16|
+|Total de Pontos Planejados e Concluídos|11|
 |Total de Pontos de dívida passada|21|
 |Total de Pontos de dívida concluídos|5|
 |Total de Pontos Adicionados|0|
 |Total de Pontos Adicionados e Concluídos|0|
-|Total de Pontos Concluídos|21|
+|Total de Pontos Concluídos|16|
 |Dívida para a próxima Sprint|21|
 
 ### Retrospectiva
