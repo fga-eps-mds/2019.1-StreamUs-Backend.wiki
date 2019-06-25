@@ -49,6 +49,8 @@
 ### Retrospectiva
 |Bom|Ruim|Melhorar|
 |----|----|-------|
+|Identificação de problemas|Demora para dar início às issues, tempo de dedicação| Pareamento, atuação dos papéis, fragmentação das issues, proatividade de MDS|
+ 
 
 ### Quadros
 
