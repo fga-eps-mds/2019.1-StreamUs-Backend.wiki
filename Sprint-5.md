@@ -7,11 +7,6 @@
 |[#39](https://github.com/fga-eps-mds/2019.1-StreamUs-Backend/issues/39)|Criar componente de Usuário Logado| 8 | Lucas e Pedro |
 |[#41](https://github.com/fga-eps-mds/2019.1-StreamUs-Backend/issues/41)|Criar componente Criar Sala| 8 | Matheus e João |
 
-* **Issues de Dívida** 
-
-|Issue|Descrição|Pontos|Responsáveis|
-|-----|---------|------|------------|
-
 
 ### **Duração**
 |Sprint | 5 |
