@@ -42,12 +42,12 @@
 |------|-----|
 |Total de Pontos Planejados|18|
 |Total de Pontos Planejados e Concluídos|5|
-|Total de Pontos de dívida passada|44|
+|Total de Pontos de dívida passada|52|
 |Total de Pontos de dívida concluídos|0|
 |Total de Pontos Adicionados|0|
 |Total de Pontos Adicionados e Concluídos|0|
 |Total de Pontos Concluídos|5|
-|Dívida para a próxima Sprint|57|
+|Dívida para a próxima Sprint|65|
 
 ### Retrospectiva
 |Bom|Ruim|Melhorar|
@@ -60,7 +60,7 @@
 ![burndown-s10](https://i.imgur.com/Dz5siXu.png)
 
 * **Velocity**     
-![velocity-s10](https://i.imgur.com/dklDu6U.png)
+![velocity-s10](https://imgur.com/PCTc72E.png)
 
 * **Quadro de Pareamento**
 ![pareamento-s10](https://i.imgur.com/svHpD8f.png)
