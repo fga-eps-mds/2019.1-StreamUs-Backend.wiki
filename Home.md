@@ -11,7 +11,7 @@ O software _StreamUs_ tem como objetivo possibilitar ao usuário escutar/adminis
 
 ### Equipe de Desenvolvimento
 |Equipe|Integrante|Email|Git|      
-|------|----------|-----|+---|         
+|------|----------|-----|---|         
 | MDS|Iago Oliveira Monteiro Ribeiro|iagorag363@gmail.com|@iagoomr|              
 | MDS|João Victor Max Bisinotti de Oliveira|joao.bisinotti@candev.com.br|@jbisinotti|               
 | MDS|Lucas Lopes Pereira|l.lopes.fga@hotmail.com|@LucasPLopes|       
